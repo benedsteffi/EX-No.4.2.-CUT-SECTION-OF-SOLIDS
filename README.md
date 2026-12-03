@@ -24,12 +24,11 @@ Create a new sketch on the XZ plane.
 9. Select the Revolve tool and choose the vertical center line as the axis.
 10.Set the revolve angle to 360° to create the complete 3D wine glass.
 
-## INPUT:
-
-![image](https://user-images.githubusercontent.com/113594316/199409656-c021c100-857a-4ae4-9752-9ae59465c9c2.png)
+## SKETCH:
+<img width="600" height="442" alt="Screenshot 2026-11-29 215935" src="https://github.com/user-attachments/assets/3d01455d-4021-4106-8107-77dde20f7b4c" />
 
 ## OUTPUT:
-<img width="705" height="442" alt="Screenshot 2026-11-29 215935" src="https://github.com/user-attachments/assets/3d01455d-4021-4106-8107-77dde20f7b4c" />
+<img width="898" height="626" alt="Screenshot 2026-12-03 212413" src="https://github.com/user-attachments/assets/6d02dcb0-5b73-4852-82fb-b4f742ad0198" />
 
 
 ## RESULT:
